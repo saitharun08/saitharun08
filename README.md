@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="SAI — Python Backend Engineer and AI Systems Builder" width="100%" />
+<img src="assets/hero.svg" width="100%" alt="SAI — Python Backend Engineer and AI Systems Builder" />
 
-### Python Backend Engineer · AI Systems Builder
-
-I build reliable backend platforms, practical AI integrations, and developer tools that connect software systems to real operational workflows.
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=760&lines=Python+Backend+Engineer;AI+Systems+Builder;API+%26+Platform+Developer;MCP+%26+Agentic+AI+Explorer" alt="Animated role introduction" />
+</a>
 
 [Portfolio](https://tharunsaia.simpleverse.in/) · [LinkedIn](https://www.linkedin.com/in/tharunsaia) · [GitHub](https://github.com/saitharun08)
 
@@ -14,61 +14,61 @@ I build reliable backend platforms, practical AI integrations, and developer too
 
 ## About
 
-- 5+ years of experience building Python backend services and APIs.
-- Focused on **Python, FastAPI, API architecture, data systems, and production engineering**.
-- Building toward **AI engineering**, with an interest in LLM-powered applications, agentic workflows, and Model Context Protocol (MCP).
-- Interested in systems that are observable, maintainable, secure, and useful in production.
+I'm a Python backend engineer with **5+ years of experience** building backend services, APIs, and production software. I enjoy turning complex requirements into reliable systems and am expanding my work into **AI engineering, LLM applications, and agentic workflows**.
+
+- Backend engineering with Python, FastAPI, API design, and data systems.
+- Building practical integrations with AI tools and Model Context Protocol (MCP).
+- Interested in maintainable architecture, observability, and cloud-native delivery.
 
 ## Technology
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,mongodb,postgres,docker,gcp,git,github,linux&perline=10" alt="Technology stack: Python, FastAPI, Django, MongoDB, PostgreSQL, Docker, Google Cloud, Git, GitHub and Linux" />
-</div>
+**Backend**  
+<img src="https://skillicons.dev/icons?i=python,fastapi,django&perline=8" alt="Python, FastAPI and Django" />
 
-**Also working with:** REST APIs · OpenAPI · Kafka · Elasticsearch · Model Context Protocol (MCP) · AI-assisted engineering.
+**Data and infrastructure**  
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,kafka,docker,gcp,linux,git&perline=8" alt="MongoDB, PostgreSQL, Kafka, Docker, Google Cloud, Linux and Git" />
 
-## Selected work
+**Also working with:** REST APIs · OpenAPI · Elasticsearch · MCP · LLM application patterns · AI-assisted engineering.
 
-### [SimpleLearn](https://github.com/saitharun08/SimpleLearn)
-A structured Tier-1 technical interview syllabus covering problem solving, data structures, algorithms, system design, computer science fundamentals, and interview preparation.
+## Featured projects
 
-### [Portfolio](https://tharunsaia.simpleverse.in/)
-Professional portfolio presenting backend engineering, applied AI tooling, selected experience, and contact information.
+### 1. GBA-PIU — Project Information Platform
 
-> Other project repositories are currently private. Their source code is intentionally not linked here.
+A platform built from the ground up to help an organisation manage and present programme and project information in one place.
+
+**Project:** [gba-piu.in](https://gba-piu.in/login/user?returnUrl=%2Fdashboard)
+
+### 2. Portfolio
+
+A professional portfolio showcasing my backend engineering experience, technical focus, and selected work.
+
+**Explore:** [tharunsaia.simpleverse.in](https://tharunsaia.simpleverse.in/)
+
+## Engineering focus
+
+<img src="assets/terminal.svg" width="100%" alt="Animated terminal showing current engineering focus" />
+
+- Production-ready AI and LLM-powered applications.
+- Retrieval-augmented generation (RAG), evaluation, and agent workflows.
+- MCP integrations and tool-using systems.
+- System design, observability, and cloud deployment.
 
 ## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saitharun08&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub account statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saitharun08&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most-used languages across public repositories" />
+
+<img src="https://raw.githubusercontent.com/saitharun08/saitharun08/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph" />
+
 </div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=saitharun08&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/saitharun08/saitharun08/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" width="100%" />
-</div>
-
-## Current focus
-
-- Designing production-ready AI and LLM-powered backend applications.
-- Learning retrieval-augmented generation (RAG), evaluation, and agent workflows.
-- Building reliable integrations with MCP and external tools.
-- Strengthening system design, observability, and cloud deployment skills.
 
 ## Let's connect
 
-If you're building backend platforms, AI-powered products, or developer tooling, I'd be happy to connect.
-
-- **Portfolio:** https://tharunsaia.simpleverse.in/
-- **LinkedIn:** https://www.linkedin.com/in/tharunsaia
-- **GitHub:** https://github.com/saitharun08
+- **Portfolio:** [tharunsaia.simpleverse.in](https://tharunsaia.simpleverse.in/)
+- **LinkedIn:** [linkedin.com/in/tharunsaia](https://www.linkedin.com/in/tharunsaia)
+- **GitHub:** [github.com/saitharun08](https://github.com/saitharun08)
 
 ---
 
 <div align="center">
-  <sub>Built with Markdown, SVG, and open-source GitHub tooling.</sub>
+  <sub>Built with Python, APIs, curiosity, and a continuous-learning mindset.</sub>
 </div>
