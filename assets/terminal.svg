@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<title id="title">SAI engineering terminal</title>
+<desc id="desc">Animated terminal showing backend and AI engineering focus.</desc>
+<rect x="8" y="8" width="984" height="254" rx="18" fill="#0b1220" stroke="#263449" stroke-width="2"/>
+<path d="M8 58H992" stroke="#263449" stroke-width="2"/>
+<circle cx="34" cy="33" r="6" fill="#f87171"/><circle cx="58" cy="33" r="6" fill="#fbbf24"/><circle cx="82" cy="33" r="6" fill="#34d399"/>
+<text x="115" y="39" fill="#94a3b8" font-family="monospace" font-size="17">sai@engineering: ~</text>
+<g font-family="monospace" font-size="22">
+  <text x="42" y="100" fill="#34d399">$ booting sai.engineering...</text>
+  <text x="42" y="137" fill="#cbd5e1">$ loading backend systems</text>
+  <text x="42" y="174" fill="#cbd5e1">$ connecting APIs + data layers</text>
+  <text x="42" y="211" fill="#cbd5e1">$ initializing AI / MCP workflows</text>
+  <text x="42" y="245" fill="#34d399" opacity="0">✓ systems ready — build something useful
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="5s" repeatCount="indefinite"/>
+  </text>
+</g>
+<rect x="455" y="227" width="13" height="22" fill="#34d399">
+  <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+</svg>
